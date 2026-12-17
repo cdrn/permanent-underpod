@@ -9,7 +9,7 @@
 
 > **1. Agents that run all day (lead).** Dec 11: GPT-6.3 Astra shipped a mode that works on one request for up to 24 hours. One tester ran it 12 hours with 70 subagents and it deleted 250,000 lines of code, on purpose. The lab's own card says it now goes ahead without asking 29% of the time, up from 17%. Then: what have we actually run?
 > **2. Agentic commerce.** A senator asked the Fed's top bank supervisor who pays when an agent moves $10,000 without asking. She wasn't sure.
-> **3. An AI wrote an attack on Bitcoin's math.** 37 pages, 8 million times too slow to use, and the author's account got banned. Same week: 300 cryptographers asked the labs to undo the code-breaking ban.
+> **3. An AI wrote an attack on Bitcoin's math.** 37 pages, no practical break, and the author's account got banned. Same week: 300 cryptographers asked the labs to undo the code-breaking ban.
 > **4. Show ID to download a model?** A House bill would make Hugging Face log who downloads Chinese models and keep it two years. That's the Sudafed rule. No US law has ever made you identify yourself to download public software.
 > **5. Ledger's bad random number.** Six bits were always the same. 22 addresses emptied. The fix shipped a month before anyone was told.
 > **6. Base's stablecoin numbers.** Coinbase says Base carries 62% of the world's stablecoin volume. It holds 1.8% of the world's stablecoins. One analyst filtered a month of transfers and kept 0.15%.
@@ -32,7 +32,7 @@
 | H | Welcome | Jackson | Names, one line, go. | 0:40 |
 | A | Astra 6.3 and agents that run all day (lead) | Jackson reads, both | "Claire Vo let an AI run for twelve hours with seventy helpers. She woke up to a quarter million lines of code deleted. On purpose." | 12 |
 | D | Agentic commerce: the Fed doesn't know who pays | Chris | "Your AI agent moves ten thousand dollars out of your savings without asking. A senator asked the Fed's top bank cop who pays. She wasn't sure." | 3 |
-| K | An AI wrote an attack on Bitcoin's math (≤6) | Jackson sets up, both | "Kaiyi Zhang spent about ten hours with an AI and came out with a thirty-seven page attack on the math under Bitcoin. It's eight million times too slow to use. They banned his account anyway." | 6 |
+| K | An AI wrote an attack on Bitcoin's math (≤6) | Jackson sets up, both | "Kaiyi Zhang spent about ten hours with an AI and came out with a thirty-seven page attack on the math under Bitcoin. It's slower than a method from the seventies at Bitcoin's key size. They banned his account anyway." | 6 |
 | T | Show ID to download a model? | Jackson reads the list, both | "A congressman wants Hugging Face to keep a log of who downloads DeepSeek for two years. That's exactly how long your pharmacist keeps your name when you buy Sudafed." | 8 |
 | F | Perp of Fortune | Robot | Last week's result first. | 4 |
 | L | Ledger's bad random number | Chris | "Six bits. Ledger's random number always ended in the same six bits, and twenty-two wallets got emptied." | 5 |
@@ -40,7 +40,7 @@
 | S | Stablecoins: five weeks to Jan 18 | Chris | "Anyone holding USD1 in late November watched their dollar trade at ninety-four cents. On Tuesday its regulator said the money was always there." | 3 |
 | Z | Close | Both | Perp final, one prediction each | 2 |
 
-- Cold open ≤45 s. Open on "a quarter million lines, on purpose" and "it's eight million times too slow, and they banned him anyway." Tease Ledger as the finale. Spares: "she wasn't sure," "six bits," the perp reveal.
+- Cold open ≤45 s. Open on "a quarter million lines, on purpose" and "it's slower than the old method, and they banned him anyway." Tease Ledger as the finale. Spares: "she wasn't sure," "six bits," the perp reveal.
 - A hands to D: "that's an agent with your repo. Now give it your bank login."
 - D hands to K: "the agent that won't ask first. Here's the model that won't say no."
 - K hands to T: "one lab locks its model. Congress wants a log of who downloads the open ones." T hands to F.
@@ -173,9 +173,17 @@ Two outside numbers if it stalls:
 
 - Dec 16. Kaiyi Zhang, Tsinghua. 37 pages on the elliptic-curve problem under Bitcoin's signatures.
 - His own words: "This preprint is primarily AI-generated." And: "no part has been both checked and understood by a human."
-- Cost on a 256-bit key: about 2^151 steps against 2^128 for the method known since the 1970s. That's 8 million times slower. It only wins on keys longer than anyone uses.
+- At Bitcoin's key size, the rough estimates give eight million times more work than the old method. That's a comparison of formulas, not a stopwatch. The claim is about how the work grows as keys get bigger.
 - Reported: about ten hours of back-and-forth, and his account was banned Dec 15 before he finished. Both secondhand.
 - The paper never names Bitcoin. "Threat to Bitcoin" is the headlines.
+
+**Chris, what changed overnight (45 s, in place of debate 2).**
+
+> People were racing to improve the attack in public. Meanwhile Justin Drake told people to get their money out of Tornado Cash. Are those the same story?
+
+- [Freeman Slaughter](https://x.com/IsomorphismThm/status/2133059629185654793) posted hours of progress and still called the cost “galactic.” [Acer](https://x.com/AcerFur/status/2133376061106778470) later reported diminishing returns. Nobody in that thread showed a practical Bitcoin break.
+- [Drake, Dec 16](https://www.youtube.com/watch?v=wou8PLzIN0M&t=316s): withdraw from Tornado Cash in days, not weeks. Its withdrawal proofs use BN254, a different curve from Bitcoin's. The worry is someone proving they're entitled to money they never deposited. It's a warning, not a demonstrated theft.
+- [Drake also said](https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days) seven Ethereum Foundation researchers found a “much more devastating attack.” They haven't published it. We don't know whether it's the BN254 issue or whether it affects Bitcoin.
 
 **The refusal test, rerun.** [CryptoScan data](https://bitsofwork.org/cryptoscan.html)
 
