@@ -5,15 +5,16 @@
 **Conflicts of interest: OpenAI is normally off as a topic. Jackson named Astra 6.3 himself (Dec 17), so it is named in A and K. Confirm before tape, or use the no-name fallback at the end of A. Chainalysis stays off. No employer names, and never read the custodian group's member list.**
 **Disclosure, on tape in K: this guide was researched with Claude, which Anthropic makes. Claude is the model that refused all 13 papers in K's test, and it loses most of the benchmark rows in A.**
 **Format: the Ep 24–27 test shape is kept (welcome ≤40 s, lead straight after, perp in the back half, every block opens on a person and a number). Keep-or-drop is still owed at the weekly review.**
-**Jackson's asks (Dec 17): Astra 6.3, and long-running agent use cases "if we have used them." Everything else is the news desk's pick. Agentic commerce is the standing topic and sits second so it can't slip a third week.**
+**Jackson's asks (Dec 17): Astra 6.3, and long-running agent use cases "if we have used them." Then (later Dec 17) "Coinbase's Base/stablecoin numbers, and dive into them": segment B. Everything else is the news desk's pick. Agentic commerce is the standing topic and sits second so it can't slip a third week.**
 
 > **1. Agents that run all day (lead).** Dec 11: GPT-6.3 Astra shipped a mode that works on one request for up to 24 hours. One tester ran it 12 hours with 70 subagents and it deleted 250,000 lines of code, on purpose. The lab's own card says it now goes ahead without asking 29% of the time, up from 17%. Then: what have we actually run?
 > **2. Agentic commerce.** A senator asked the Fed's top bank supervisor who pays when an agent moves $10,000 without asking. She wasn't sure.
 > **3. An AI wrote an attack on Bitcoin's math.** 37 pages, 8 million times too slow to use, and the author's account got banned. Same week: 300 cryptographers asked the labs to undo the code-breaking ban.
 > **4. Ledger's bad random number.** Six bits were always the same. 22 addresses emptied. The fix shipped a month before anyone was told.
 > **5. 919,000 bitcoin moved in ten days.** Exchanges re-keyed. Satoshi's 1.1 million didn't. And the upgrade's authors now call it "a migration to secp521r1."
-> **6. Stablecoins: five weeks to the license deadline.** Miss Jan 18 and it's a possible criminal case. The regulator in charge spent Tuesday explaining a coin that hit 94 cents.
-> **Ceiling 52 minutes.** Slate runs ~47. If long: Q drops to 2 minutes, then S loses the freeze half.
+> **6. Base's stablecoin numbers.** Coinbase says Base carries 62% of the world's stablecoin volume. It holds 1.8% of the world's stablecoins. One analyst filtered a month of transfers and kept 0.15%.
+> **7. Stablecoins: five weeks to the license deadline.** Miss Jan 18 and it's a possible criminal case. The regulator in charge spent Tuesday explaining a coin that hit 94 cents.
+> **Ceiling 52 minutes.** Slate runs ~50. If long: Q goes to the bench first, then S drops to the deadline only.
 
 ## Title candidates (pick before the edit; packaging is a launch-day gate)
 
@@ -34,14 +35,16 @@
 | K | An AI wrote an attack on Bitcoin's math | Jackson sets up, both | "Kaiyi Zhang spent about ten hours with an AI and came out with a thirty-seven page attack on the math under Bitcoin. It's eight million times too slow to use. They banned his account anyway." | 7 |
 | F | Perp of Fortune | Robot | Last week's result first. | 4 |
 | L | Ledger's bad random number | Chris | "Six bits. Ledger's random number always ended in the same six bits, and twenty-two wallets got emptied." | 6 |
-| Q | 919,000 bitcoin moved, and the upgrade fight | Jackson | "One exchange moved three hundred forty thousand bitcoin in a day. Satoshi's million didn't move." | 5 |
-| S | Stablecoins: five weeks to Jan 18 | Chris | "Anyone holding USD1 in late November watched their dollar trade at ninety-four cents. On Tuesday its regulator said the money was always there." | 7 |
+| Q | 919,000 bitcoin moved, and the upgrade fight | Jackson | "One exchange moved three hundred forty thousand bitcoin in a day. Satoshi's million didn't move." | 3 |
+| B | Base's stablecoin numbers, filtered | Jackson reads the table, Chris leads | "Coinbase says its chain carries sixty-two percent of the world's stablecoin volume. It holds one point eight percent of the world's stablecoins." | 8 |
+| S | Stablecoins: five weeks to Jan 18 | Chris | "Anyone holding USD1 in late November watched their dollar trade at ninety-four cents. On Tuesday its regulator said the money was always there." | 4 |
 | Z | Close | Both | Perp final, one prediction each | 2 |
 
 - Cold open ≤45 s. Open on "a quarter million lines, on purpose" and "it's eight million times too slow, and they banned him anyway." Tease Ledger as the finale. Spares: "she wasn't sure," "six bits," the perp reveal.
 - A hands to D: "that's an agent with your repo. Now give it your bank login."
 - D hands to K: "the agent that won't ask first. Here's the model that won't say no."
 - K hands to F. L hands to Q: "that's a bug in one wallet. Here's a third of all bitcoin with the key showing."
+- Q hands to B: "that's coins that didn't move. Here's a chain where every dollar moves five hundred times a month." B hands to S: "Coinbase pays 3.75% on USDC. Five weeks from now there's a rule about that."
 - Edit note: the stored like-sub bite goes in at ~2 min and at the end. Fix the 2-frame stock-Tyler flash in bite v2 first.
 
 ## Intros in Jackson's voice (riff, don't read)
@@ -65,6 +68,12 @@
 **L** — "Chris. No quantum computer, no AI. Ledger's random number generator always ended in the same six bits. Walk me through how that empties a wallet."
 
 **Q** — "Last week we said a third of all bitcoin has its key showing. In ten days, nine hundred nineteen thousand of those coins moved. None of them Satoshi's."
+
+**B (about 45 seconds)**
+
+> Chris. Coinbase told investors that Base carries sixty-two percent of the world's stablecoin volume. More than every other chain combined. Base holds about five billion dollars of stablecoins. That's one point eight percent of the world's, sixth place.
+>
+> So how do you do sixty-two percent of the volume with under two percent of the money? One data shop looked at a month: two point seven trillion dollars moved. Then they took out the bots and the plumbing. Four billion left. That's zero point one five percent. Which number is real?
 
 **S** — "Chris, your corner. Five weeks until every stablecoin in America needs a license. What happens on January nineteenth to the ones that don't have it?"
 
@@ -192,7 +201,7 @@ Two outside numbers if it stalls:
 - **Debate:** Ledger closed the hole a month early by accident and people who didn't update got drained. Good luck or bad process? And if a hardware wallet can't get one random number right, do you trust it with the counter-based signatures in Bitcoin's upgrade?
 - **Do NOT say:** Taproot or Bitcoin is broken; seeds leaked; a confirmed theft total; Ledger hid it; a dollar value.
 
-### Q — 919,000 bitcoin moved, and the upgrade fight (Jackson, ≤5 min)
+### Q — 919,000 bitcoin moved, and the upgrade fight (Jackson, ≤3 min; first to the bench)
 
 [The Block, Dec 16](https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839) · [Delving thread](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)
 
@@ -206,7 +215,56 @@ Two outside numbers if it stalls:
 - **Debate:** exchanges did in a week what developers say needs a soft fork. Proof migration works, or proof only custodians can move?
 - **Do NOT say:** any price; the coins are "safe now"; anything is scheduled or has a BIP number; the old curve is dropped (it's in as a hybrid); the custodian list. Ark and Spark impact is "we think" only, and better left for Tyler.
 
-### S — Stablecoins: five weeks to Jan 18 (Chris, ≤7 min)
+### B — Base's stablecoin numbers, filtered (Jackson reads the table, Chris leads; ≤8 min)
+
+**Premise check:** Coinbase published nothing new this week. Its latest official numbers are the Q3 results (Oct 29). What ran this week was third-party: a Dec 11 piece on Base's 22 currencies and a Dec 16 note on Base's deposits falling. So the segment is Coinbase's standing claims against what's left after filtering.
+
+**Read-aloud table**
+
+| What Coinbase or Base says | What's left |
+|---|---|
+| 62% of the world's onchain stablecoin volume (Q1 results, May 7) | 1.8% of the world's stablecoins: $5.04B, 6th place |
+| $2.7 trillion moved on Base in 30 days (raw) | $4 billion organic: 0.15% |
+| $2.1 trillion settled in 30 days (a second tracker) | $103 billion between real parties: 4.9% |
+| Stablecoins in 22 currencies, against Ethereum's 16 | Non-dollar coins are about 1% of supply; nine of them total $2.7M |
+| "100M+ payments" by AI agents | About $3.7M in Q3, five cents each |
+| Shopify checkout in USDC | $42M in 16 months |
+| $22B of USDC held at Coinbase | $5B of stablecoins on Base |
+
+**Why the numbers disagree**
+
+- The 62% is already a filtered number, from Artemis. It removes only two things: bots racing each other for trades, and an exchange moving coins between its own wallets. Everything else stays in. The press release carried no footnote. [Q1 release](https://investor.coinbase.com/news/news-details/2026/Coinbase-Q1-Financial-Results-Show-Resilient-Financial-Performance-Driven-by-New-All-Time-High-Crypto-Trading-Volume-Market-Share/default.aspx)
+- [Allium](https://www.allium.so/blog/base-chain/) strips nearly everything that moves between services. Its raw figure means every dollar on Base changed hands about 500 times in a month. Its organic figure is under one time.
+- A second tracker, [ACHIVX](https://achivx.com/blog/bank-picked-usdc-chain-6-5x-fewer-transfers/): about 16 bot addresses a day received $258B in a month. One day, Oct 12, settled $406B against a normal day of $26B.
+- Base is cheap and full of routers and bots, so it wins when the definition is loosest.
+- Coinbase's growth claim went from "10x" (Q1) to "7x" (Q2). We found no Base volume claim in the Q3 deck text; the charts are images, so say "we didn't see one."
+
+**What's real**
+
+- Supply: [$5.04B](https://defillama.com/stablecoins/Base) on Dec 17, up about 9% this year. 82% is USDC. Ethereum holds 26 times more, Tron 18 times.
+- Size: the average organic USDC transfer on Base is $294. On Ethereum it's $6,834. Small payments do happen here.
+- New #2 on Base: OUSD at $302M, up 222% in 30 days. Coinbase owns a fifth of it, with Stripe, Shopify, Visa and Mastercard. It co-owns a rival to USDC.
+
+**Where Coinbase's money comes from** ([Q3 deck](https://www.sec.gov/Archives/edgar/data/0001679788/000167978826000121/q326earningsdeck_vsec.htm))
+
+- Stablecoin revenue: $306.9M in Q3, 26% of net revenue. By quarter: $331M, $305M, $292M, $307M.
+- It comes from USDC held at Coinbase ($202M) and a share of Circle's interest on USDC elsewhere ($126M, down from $196M a year ago). Not from Base.
+- Base itself: the chain's fee income is running about $40M a year on DeFiLlama's count, and falling every quarter.
+- Coinbase pays 3.75% on USDC. Reported cost: about $129M a quarter.
+- Jan 18: the new rule bars issuers from paying interest. Coinbase isn't the issuer; third-party rewards reportedly get case-by-case review. If the rewards had to stop, would the $22B stay?
+
+**This month:** Base deposits fell 22.8% in a week to $3.55B. Morpho, which runs Coinbase's USDC loans, cleared 14,000 liquidations across about 11,000 borrowers in three days, $325M repaid, no bad debt. Stablecoin supply barely moved. [The Block, Dec 16](https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785)
+
+**Debates**
+
+1. Which is Base's stablecoin volume: 62% of the world, or $4B a month? Payments network, or plumbing for Coinbase's own apps?
+2. Coinbase makes $300M a quarter on USDC and Base holds $5B of it. Does Base matter to that business at all?
+3. Coinbase co-owns OUSD. Hedge, leverage on Circle, or a conflict?
+4. Chris: is 3.75% a "reward" or interest? What happens to it after Jan 18?
+
+**Do NOT say:** the numbers are fake or fraudulent (they're different definitions; each source says what it counts); any share price; why the liquidations happened beyond "a selloff"; the $17 trillion, $46 trillion or $164B-a-day claims as Coinbase's (no primary source found); any comparison to a host's employer.
+
+### S — Stablecoins: five weeks to Jan 18 (Chris, ≤4 min)
 
 **The deadline.** [The Block, Dec 14](https://theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353) · [FDIC, Dec 10](https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act)
 
@@ -221,7 +279,7 @@ Two outside numbers if it stalls:
 - Dec 15, the same regulator to the Senate: it "had adequate reserves to redeem dollar for dollar" at all times.
 - Four House members want an answer on the bank charter by Dec 18. Check before tape.
 
-**Freezes work, so thieves swap (if time).**
+**Freezes work, so thieves swap (bench; only if B runs short).**
 
 - Tether says it froze $3.7B this year across 3,800 wallets. Its own number.
 - Dec 16: an attacker took $3.47M in USDC from Initia and was in DAI, which nobody can freeze, within four minutes. The chain halted eight minutes after the theft. Third hit in 54 days. [CryptoTimes](https://www.cryptotimes.io/2026/12/17/initia-hacker-swapped-3-47m-usdc-to-dai-minutes-before-l1-halt/)
@@ -255,13 +313,14 @@ Two outside numbers if it stalls:
 ## Host pre-read / before recording
 
 - **Jackson:** confirm the OpenAI call; check the log numbers in A; rehearse the A and K openers; pick the title; pull the Micron result for the perp.
-- **Chris:** read Ledger's Dec 15 report; bring answers to the four questions in A; check whether the regulators answered the House letter; read the Money piece for D.
+- **Chris:** read the Allium post and Coinbase's Q3 deck for B and have a view on which filter is fair; read Ledger's Dec 15 report; bring answers to the four questions in A; check whether the regulators answered the House letter; read the Money piece for D.
 - **Check before quoting (not seen at the source):**
   - A: the 24-hour reset rule and how to cancel a run; the 1M context figure; the "two thirds" hallucination comparison; the $1,100 day cost (ours).
   - K: the ten hours and the account ban (the FT piece is paywalled); the letter's signer count (our count of the page).
   - D: Bowman's words; Gallego's letter; the fifth bank's clause.
   - L: later theft counts (25 sweeps and 5.67 BTC, or 521 wallets and 8 BTC).
   - Q: CryptoQuant's own report; the 4-minute Initia timeline comes from one outlet.
+  - B: the 62% in dollars (chart images); the $129M rewards cost and the Circle split (not seen in the filing); agent-payment totals; Shopify's $42M; whether Coinbase made a Q3 volume claim.
   - S: the exact day of the 94 cents; the $5M capital floor; Tether's figures are self-reported.
 - **Fact guardrails:** no BTC price or ETF numbers; no token prices; no Chainalysis; no employer names; no custodian member list; no buy or sell calls; nobody has broken any curve in use; Bitcoin has adopted nothing.
 - **Close:** perp final, one prediction each. Tease only what a host claims: the Jan 18 deadline, whether a lab answers the letter, the first 24-hour-agent disaster.
