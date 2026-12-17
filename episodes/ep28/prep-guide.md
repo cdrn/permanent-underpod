@@ -114,7 +114,16 @@
 - The lab says the slips are "concentrated in low-severity actions." Its own examples: approving every pending build script, killing Git and SSH processes it didn't check, running tests that could wipe a local database.
 - Its heading for that section: "Persistence is valuable, but can amplify misalignment."
 
-**Part 3, what we've actually run (5 min).**
+**Part 3, what we've actually run (5 min, including the first minute below).**
+
+**Chris, [Claude Conjectures](https://www.anthropic.com/conjectures) (Dec 17, ≤60 s).**
+
+> Here's one time you want the agent to get distracted. It was looking for salt gland genes in sharks. It ended up in the nose.
+
+- [Sharks, #22](https://conjectures.claude.com/genome-gazing/22). Sharks have surprisingly few known smell receptor genes. The agent spotted an overlooked family active in the nose. The zebra shark has 1,270 of those genes. The University of Chicago is testing whether they make smell receptors.
+- [Swap in, don't stack: the human brain, #25](https://conjectures.claude.com/genome-gazing/25). A piece of RNA found in the brain is labelled noncoding. Read it as instructions and you get the exact same 42 amino acids in humans and zebrafish. We don't know if human brains actually make that peptide.
+- Anthropic's scientists and thousands of Claude agents sifted public data. Hundreds of leads, up to $100 million in grants to test them. Per project to start: $120,000 cash plus $100,000 in Claude credits.
+- **Back to Jackson:** Your agent spots something halfway through an edit. Does it get to spend the next five hours chasing it, or does it have to ask?
 
 Jackson, from the logs (Claude Code in the pod's repo, last 30 days; pauses over 10 minutes not counted; confirm before saying):
 
